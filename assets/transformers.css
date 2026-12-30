@@ -1,0 +1,40 @@
+/* assets/transformer.css */
+/* Custom styles for transformation tab */
+
+.transformation-card {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.viz-card {
+    background: #f8f9fa;
+    border-radius: 10px;
+    padding: 15px;
+    border: 1px solid #e9ecef;
+}
+
+.slider-container {
+    padding: 10px;
+    background: white;
+    border-radius: 8px;
+    border: 1px solid #dee2e6;
+}
+
+.stats-table {
+    font-size: 0.9rem;
+}
+
+.stats-table th {
+    background-color: #343a40;
+    color: white;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .transformation-controls {
+        margin-bottom: 20px;
+    }
+}
